@@ -5,7 +5,7 @@ github - git's server
 version control : keep a track of how your file changes over a period of time
 who, when, what
 
-repository = repo = folder
+repository = repo = folder = empty project structure
 
 Git Commands
     Initialize Git :-
@@ -23,4 +23,7 @@ Git Commands
         -> git config --global user.name 'Your Name'
         -> git config --global user.email 'Your Email'
 
-        
+    Multiple ways to share code; pendrive, zip file, email but the methods aren't *consistent*
+    so person A can push his code in the remote server and person B can pull that code.
+        -> if the change in the code then, is made by person B(puller) it is called current change
+        -> if the change in the code then, is made by person A(pusher) it is called incoming change
