@@ -11,6 +11,7 @@ Git Commands
     Initialize Git :-
         -> git init 
         -> Initialize empty git repo
+        -> one time process, only whne creating a new folder
 
     Local changes -> staged changes :-
        -> git add file_path  (single file)
@@ -27,3 +28,6 @@ Git Commands
     so person A can push his code in the remote server and person B can pull that code.
         -> if the change in the code then, is made by person B(puller) it is called current change
         -> if the change in the code then, is made by person A(pusher) it is called incoming change
+
+    Push :-
+        ->git push
