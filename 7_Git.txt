@@ -1,0 +1,26 @@
+
+git - source or version control 
+github - git's server
+
+version control : keep a track of how your file changes over a period of time
+who, when, what
+
+repository = repo = folder
+
+Git Commands
+    Initialize Git :-
+        -> git init 
+        -> Initialize empty git repo
+
+    Local changes -> staged changes :-
+       -> git add file_path  (single file)
+       -> git add .          (multiple files)
+
+    commit :-
+        -> git commit -m 'message'
+
+    one time validation :-
+        -> git config --global user.name 'Your Name'
+        -> git config --global user.email 'Your Email'
+
+        
